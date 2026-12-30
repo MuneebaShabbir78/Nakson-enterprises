@@ -1,0 +1,686 @@
+/* ==========================================
+   NAKSON ENTERPRISES - ABOUT US
+   PREMIUM DARK & GOLD THEME
+========================================== */
+
+.nak-about {
+  --nak-gold: #d4af37;
+  --nak-gold-light: #d4af37;
+  --nak-gold-dark: #d4af37;
+  --nak-bg: #0b0c0e;
+  --nak-bg-light: #111317;
+  --nak-card: #15171b;
+  --nak-white: #f5f4f0;
+  --nak-muted: #a4a5a9;
+  --nak-border: rgba(201, 164, 92, 0.17);
+
+  background: var(--nak-bg);
+  color: var(--nak-white);
+  font-family: inherit;
+  overflow: hidden;
+  width: 100%;
+}
+
+.nak-about * {
+  box-sizing: border-box;
+}
+
+.nak-about a {
+  text-decoration: none;
+}
+
+.nak-about-container {
+  width: min(1200px, 88%);
+  margin: 0 auto;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.nak-about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--nak-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.nak-about-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: var(--nak-gold);
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.nak-about-hero {
+  min-height: 590px;
+  height: 78vh;
+  max-height: 780px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+  background: #08090b;
+  isolation: isolate;
+}
+
+.nak-about-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 9, 11, 0.98) 0%,
+      rgba(8, 9, 11, 0.87) 40%,
+      rgba(8, 9, 11, 0.35) 100%
+    ),
+    linear-gradient(0deg, rgba(8, 9, 11, 0.85), transparent 50%),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop");
+
+  background-position: center;
+  background-size: cover;
+}
+
+.nak-about-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(201, 164, 92, 0.05));
+}
+
+.nak-about-hero-content {
+  max-width: 850px;
+  position: relative;
+  z-index: 2;
+}
+
+.nak-about-hero h1 {
+  font-size: clamp(42px, 6.5vw, 82px);
+  line-height: 1.13;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin: 28px 0;
+  color: var(--nak-white);
+}
+
+.nak-about-hero h1 span {
+  color: var(--nak-gold-light);
+}
+
+.nak-about-hero-content p {
+  color: #c0c1c4;
+  max-width: 570px;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.nak-about-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  padding: 17px 25px;
+  background: linear-gradient(
+    135deg,
+    var(--nak-gold-light),
+    var(--nak-gold-dark)
+  );
+  color: #101010;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  transition: 0.35s ease;
+}
+
+.nak-about-hero-btn span {
+  font-size: 19px;
+}
+
+.nak-about-hero-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px rgba(201, 164, 92, 0.2);
+}
+
+.nak-about-hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: #8d8d91;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   OVERVIEW
+========================================== */
+
+.nak-about-overview {
+  padding: 120px 0;
+  background:
+    radial-gradient(
+      circle at 0% 50%,
+      rgba(201, 164, 92, 0.045),
+      transparent 40%
+    ),
+    var(--nak-bg);
+}
+
+.nak-about-overview-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 85px;
+}
+
+.nak-about-overview-content h2 {
+  font-size: clamp(36px, 4.5vw, 57px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 25px 0;
+}
+
+.nak-about-overview-content h2 span {
+  color: var(--nak-gold);
+}
+
+.nak-about-gold-line {
+  width: 65px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--nak-gold), transparent);
+  margin: 30px 0;
+}
+
+.nak-about-overview-content p {
+  font-size: 15px;
+  line-height: 1.95;
+  color: var(--nak-muted);
+  margin-bottom: 20px;
+}
+
+.nak-about-overview-content .nak-about-lead {
+  color: #e0dfda;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.nak-about-trust {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid var(--nak-border);
+}
+
+.nak-about-trust-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--nak-gold);
+  border: 1px solid var(--nak-border);
+  background: rgba(201, 164, 92, 0.05);
+}
+
+.nak-about-trust div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nak-about-trust strong {
+  font-size: 14px;
+  color: var(--nak-white);
+}
+
+.nak-about-trust div span {
+  color: var(--nak-muted);
+  font-size: 12px;
+}
+
+.nak-about-image-wrap {
+  position: relative;
+  padding: 0 20px 25px 0;
+}
+
+.nak-about-image-frame {
+  height: 510px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--nak-border);
+}
+
+.nak-about-image-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(8, 9, 11, 0.4), transparent 60%);
+}
+
+.nak-about-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.nak-about-image-wrap:hover img {
+  transform: scale(1.06);
+}
+
+.nak-about-image-decoration {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: 70%;
+  height: 65%;
+  border: 1px solid rgba(201, 164, 92, 0.3);
+}
+
+.nak-about-image-badge {
+  position: absolute;
+  left: -35px;
+  bottom: 55px;
+  padding: 25px 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background: #141519;
+  border: 1px solid var(--nak-border);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.nak-about-image-badge > span {
+  color: var(--nak-gold-light);
+  font-size: 22px;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+.nak-about-image-badge strong {
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.nak-about-badge-line {
+  height: 1px;
+  width: 100%;
+  background: var(--nak-gold);
+  margin: 8px 0;
+}
+
+.nak-about-image-badge small {
+  font-size: 9px;
+  color: var(--nak-muted);
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.nak-about-section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 65px;
+}
+
+.nak-about-section-heading .nak-about-eyebrow {
+  justify-content: center;
+}
+
+.nak-about-section-heading h2 {
+  font-size: clamp(35px, 4.5vw, 55px);
+  margin: 23px 0;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.nak-about-section-heading h2 span {
+  color: var(--nak-gold);
+}
+
+.nak-about-section-heading p {
+  font-size: 15px;
+  color: var(--nak-muted);
+  line-height: 1.9;
+  max-width: 570px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   VALUES
+========================================== */
+
+.nak-about-values {
+  padding: 120px 0;
+  background: var(--nak-bg);
+}
+
+.nak-about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.nak-about-value-card {
+  position: relative;
+  padding: 30px 28px;
+  min-height: 260px;
+  background: #121418;
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  transition: 0.4s ease;
+  overflow: hidden;
+}
+
+.nak-about-value-card:hover {
+  border-color: rgba(201, 164, 92, 0.4);
+  background: #17191d;
+  transform: translateY(-6px);
+}
+
+.nak-about-value-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.nak-about-value-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: var(--nak-gold);
+  border: 1px solid var(--nak-border);
+  background: rgba(201, 164, 92, 0.06);
+}
+
+.nak-about-value-number {
+  font-size: 30px;
+  font-weight: 700;
+  color: rgba(201, 164, 92, 0.18);
+}
+
+.nak-about-value-card h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: var(--nak-white);
+}
+
+.nak-about-value-card p {
+  color: var(--nak-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.nak-about-value-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: var(--nak-gold);
+  transition: width 0.4s ease;
+}
+
+.nak-about-value-card:hover .nak-about-value-line {
+  width: 100%;
+}
+
+/* ==========================================
+   RESPONSIVE - TABLETS
+========================================== */
+
+@media (max-width: 1100px) {
+  .nak-about-overview-grid {
+    gap: 50px;
+  }
+
+  .nak-about-division-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nak-about-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nak-about-division-card {
+    min-height: 290px;
+  }
+
+  .nak-about-image-frame {
+    height: 440px;
+  }
+}
+
+/* ==========================================
+   RESPONSIVE - MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+  .nak-about-container {
+    width: 90%;
+  }
+
+  .nak-about-hero {
+    height: auto;
+    min-height: 580px;
+    max-height: none;
+    padding: 100px 5% 90px;
+  }
+
+  .nak-about-hero-bg {
+    background-position: 60% center;
+  }
+
+  .nak-about-hero h1 {
+    font-size: clamp(38px, 9vw, 58px);
+    letter-spacing: -1.2px;
+    margin: 24px 0;
+  }
+
+  .nak-about-hero-content p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .nak-about-hero-bottom {
+    left: 5%;
+    right: 5%;
+    bottom: 22px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .nak-about-overview {
+    padding: 80px 0;
+  }
+
+  .nak-about-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .nak-about-overview-content h2 {
+    font-size: 40px;
+  }
+
+  .nak-about-overview-content p {
+    font-size: 14px;
+  }
+
+  .nak-about-overview-content .nak-about-lead {
+    font-size: 15px;
+  }
+
+  .nak-about-image-wrap {
+    margin-left: 20px;
+  }
+
+  .nak-about-image-frame {
+    height: 400px;
+  }
+
+  .nak-about-image-badge {
+    left: -20px;
+    bottom: 40px;
+    padding: 20px 25px;
+  }
+
+  .nak-about-divisions,
+  .nak-about-values {
+    padding: 80px 0;
+  }
+
+  .nak-about-section-heading {
+    margin-bottom: 45px;
+  }
+
+  .nak-about-section-heading h2 {
+    font-size: 38px;
+  }
+
+  .nak-about-section-heading p {
+    font-size: 13px;
+  }
+
+  .nak-about-division-grid,
+  .nak-about-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .nak-about-division-card {
+    padding: 28px 20px 22px;
+    min-height: 310px;
+  }
+
+  .nak-about-division-card h3 {
+    font-size: 17px;
+  }
+
+  .nak-about-division-card p {
+    font-size: 12px;
+  }
+
+  .nak-about-value-card {
+    padding: 25px 20px;
+    min-height: 250px;
+  }
+
+  .nak-about-value-card h3 {
+    font-size: 18px;
+  }
+
+  .nak-about-value-card p {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .nak-about-hero {
+    min-height: 520px;
+  }
+
+  .nak-about-hero h1 {
+    font-size: 37px;
+    line-height: 1.2;
+  }
+
+  .nak-about-hero-content p {
+    font-size: 13px;
+  }
+
+  .nak-about-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .nak-about-hero-bottom span:last-child {
+    display: none;
+  }
+
+  .nak-about-overview-content h2 {
+    font-size: 34px;
+  }
+
+  .nak-about-image-frame {
+    height: 300px;
+  }
+
+  .nak-about-image-badge {
+    padding: 16px 20px;
+  }
+
+  .nak-about-image-badge > span {
+    font-size: 18px;
+  }
+
+  .nak-about-image-badge strong {
+    font-size: 10px;
+  }
+
+  .nak-about-division-grid,
+  .nak-about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nak-about-division-card {
+    min-height: 270px;
+    padding: 30px 25px 25px;
+  }
+
+  .nak-about-value-card {
+    min-height: 230px;
+  }
+
+  .nak-about-section-heading h2 {
+    font-size: 33px;
+  }
+
+  .nak-about-hero-btn,
+  .nak-about-cta-btn {
+    padding: 16px 20px;
+    gap: 20px;
+    font-size: 10px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .nak-about *,
+  .nak-about *::before,
+  .nak-about *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

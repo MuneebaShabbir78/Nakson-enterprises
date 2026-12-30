@@ -1,0 +1,384 @@
+/* ==============================
+   TECHNOLOGY SOLUTIONS
+================================ */
+
+.tech-solutions {
+  position: relative;
+  width: 100%;
+  padding: 110px 0;
+  background: #080808;
+  color: #f5f2eb;
+  overflow: hidden;
+  border-top: 1px solid rgba(197, 164, 109, 0.15);
+}
+
+.tech-solutions::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -200px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(
+    circle,
+    rgba(197, 164, 109, 0.07),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.tech-solutions-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1360px;
+  padding: 0 55px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   HEADING
+================================ */
+
+.tech-solutions-heading {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 75px;
+}
+
+.tech-eyebrow {
+  display: block;
+  margin-bottom: 25px;
+  color: #d4af37;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.tech-heading-left h2 {
+  margin: 0;
+  color: #f5f2eb;
+  font-size: clamp(38px, 5vw, 66px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.tech-heading-left h2 span {
+  color: #d4af37;
+}
+
+.tech-heading-right {
+  max-width: 350px;
+  justify-self: end;
+}
+
+.tech-heading-right p {
+  margin: 0;
+  color: #99958d;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ==============================
+   SERVICE ROWS
+================================ */
+
+.tech-services-list {
+  border-top: 1px solid #d4af37;
+}
+
+.tech-service-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.8fr 2fr 2.4fr 40px;
+  align-items: center;
+  gap: 35px;
+  padding: 38px 10px;
+  border-bottom: 1px solid #d4af37;
+  transition:
+    border-color 0.35s ease,
+    padding 0.35s ease,
+    background 0.35s ease;
+  animation: techFadeUp 0.7s ease both;
+}
+
+.tech-service-row:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.tech-service-row:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.tech-service-row:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.tech-service-row:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+.tech-service-row:nth-child(6) {
+  animation-delay: 0.5s;
+}
+
+.tech-service-row:hover {
+  border-bottom-color: #d4af37;
+  padding-left: 20px;
+  background: linear-gradient(90deg, rgba(197, 164, 109, 0.045), transparent);
+}
+
+/* Number */
+
+.tech-service-number {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.tech-service-number span {
+  color: #d4af37;
+  font-family: monospace;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.tech-number-line {
+  width: 25px;
+  height: 1px;
+  background: #d4af37;
+  transition: width 0.35s ease;
+}
+
+.tech-service-row:hover .tech-number-line {
+  width: 45px;
+  background: #d4af37;
+}
+
+/* Title */
+
+.tech-service-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.tech-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  color: #d4af37;
+  font-size: 27px;
+  transition: transform 0.35s ease;
+}
+
+.tech-service-row:hover .tech-service-icon {
+  transform: scale(1.2) rotate(8deg);
+}
+
+.tech-service-title h3 {
+  margin: 0;
+  color: #f5f2eb;
+  font-size: clamp(17px, 1.7vw, 23px);
+  font-weight: 500;
+  line-height: 1.4;
+  transition: color 0.35s ease;
+}
+
+.tech-service-row:hover .tech-service-title h3 {
+  color: #d4af37;
+}
+
+/* Description */
+
+.tech-service-description p {
+  margin: 0;
+  color: #99958d;
+  font-size: 14px;
+  line-height: 1.9;
+  transition: color 0.35s ease;
+}
+
+.tech-service-row:hover .tech-service-description p {
+  color: #c5c0b7;
+}
+
+/* Arrow */
+
+.tech-service-arrow {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tech-service-arrow span {
+  color: #77736c;
+  font-size: 24px;
+  transition:
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.tech-service-row:hover .tech-service-arrow span {
+  color: #d4af37;
+  transform: translate(5px, -5px);
+}
+
+/* ==============================
+   ANIMATION
+================================ */
+
+@keyframes techFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==============================
+   TABLET
+================================ */
+
+@media (max-width: 992px) {
+  .tech-solutions-container {
+    padding: 0 35px;
+  }
+
+  .tech-solutions-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .tech-heading-right {
+    justify-self: start;
+    max-width: 500px;
+  }
+
+  .tech-service-row {
+    grid-template-columns: 70px 1.5fr 2fr 25px;
+    gap: 20px;
+  }
+
+  .tech-service-number {
+    gap: 8px;
+  }
+
+  .tech-number-line {
+    width: 15px;
+  }
+}
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  .tech-solutions {
+    padding: 75px 0;
+  }
+
+  .tech-solutions-container {
+    padding: 0 22px;
+  }
+
+  .tech-solutions-heading {
+    margin-bottom: 45px;
+    gap: 18px;
+  }
+
+  .tech-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+
+  .tech-heading-left h2 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+  }
+
+  .tech-heading-right p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .tech-service-row {
+    grid-template-columns: 45px 1fr 25px;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .tech-service-number {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .tech-service-number span {
+    font-size: 17px;
+  }
+
+  .tech-number-line {
+    display: none;
+  }
+
+  .tech-service-title {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 10px;
+  }
+
+  .tech-service-icon {
+    min-width: 24px;
+    font-size: 21px;
+  }
+
+  .tech-service-title h3 {
+    font-size: 16px;
+  }
+
+  .tech-service-description {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+
+  .tech-service-description p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .tech-service-arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .tech-service-arrow span {
+    font-size: 20px;
+  }
+
+  .tech-service-row:hover {
+    padding-left: 5px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-service-row {
+    animation: none;
+  }
+
+  .tech-service-row,
+  .tech-service-icon,
+  .tech-service-arrow span {
+    transition: none;
+  }
+}

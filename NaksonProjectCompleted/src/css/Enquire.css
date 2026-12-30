@@ -1,0 +1,667 @@
+/* =========================================
+   NAKSON ENTERPRISES - ENQUIRE PAGE
+   Premium Black & Gold Theme
+========================================= */
+
+.enquire-page {
+  --enquire-gold: #d4af37;
+  --enquire-gold-light: #e5c65b;
+  --enquire-bg: #080808;
+  --enquire-card: #111111;
+  --enquire-input: #0b0b0b;
+  --enquire-border: #303030;
+  --enquire-white: #f5f5f5;
+  --enquire-muted: #999999;
+
+  width: 100%;
+  min-height: 100vh;
+  background: var(--enquire-bg);
+  color: var(--enquire-white);
+  font-family: "Inter", sans-serif;
+}
+
+.enquire-page *,
+.enquire-page *::before,
+.enquire-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.enquire-hero {
+  position: relative;
+  padding: 95px 25px 85px;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at center top,
+      rgba(212, 175, 55, 0.09),
+      transparent 60%
+    ),
+    linear-gradient(145deg, #101010, #080808);
+
+  border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.enquire-hero-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.enquire-eyebrow {
+  display: inline-block;
+  color: var(--enquire-gold);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.enquire-hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+  color: var(--enquire-white);
+  margin: 0 0 22px;
+}
+
+.enquire-hero h1 span {
+  color: var(--enquire-gold);
+}
+
+.enquire-hero p {
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--enquire-muted);
+  margin: 0;
+}
+
+.enquire-hero-line {
+  width: 65px;
+  height: 2px;
+  background: var(--enquire-gold);
+  margin-top: 32px;
+}
+
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.enquire-section {
+  background: var(--enquire-bg);
+  padding: 75px 25px 100px;
+}
+
+.enquire-container {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.enquire-form {
+  width: 100%;
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(212, 175, 55, 0.035),
+      transparent 45%
+    ),
+    var(--enquire-card);
+
+  border: 1px solid rgba(212, 175, 55, 0.27);
+  border-radius: 10px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================
+   FORM HEADER
+========================================= */
+
+.enquire-form-header {
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.17);
+}
+
+.enquire-form-header .enquire-eyebrow {
+  margin-bottom: 13px;
+}
+
+.enquire-form-header h2 {
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--enquire-white);
+  margin: 0 0 10px;
+}
+
+.enquire-form-header p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--enquire-muted);
+  margin: 0;
+}
+
+/* =========================================
+   FORM GROUPS
+========================================= */
+
+.enquire-group {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.enquire-section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.enquire-step {
+  width: 39px;
+  height: 39px;
+  min-width: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 5px;
+
+  color: var(--enquire-gold);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.enquire-section-heading h3 {
+  color: var(--enquire-white);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0 0 5px;
+}
+
+.enquire-section-heading p {
+  color: var(--enquire-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================
+   BUSINESS SECTOR SELECTION
+========================================= */
+
+.sector-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sector-option {
+  display: block;
+  cursor: pointer;
+  position: relative;
+}
+
+.sector-option input,
+.budget-option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.sector-card {
+  position: relative;
+  min-height: 125px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 13px;
+
+  padding: 18px 16px;
+
+  background: #0b0b0b;
+  border: 1px solid var(--enquire-border);
+  border-radius: 6px;
+
+  transition: all 0.25s ease;
+}
+
+.sector-icon {
+  font-size: 27px;
+  color: var(--enquire-gold);
+}
+
+.sector-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e5e5e5;
+}
+
+.sector-check {
+  position: absolute;
+  top: 10px;
+  right: 11px;
+
+  width: 19px;
+  height: 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: var(--enquire-gold);
+  color: #080808;
+
+  font-size: 11px;
+
+  opacity: 0;
+  transform: scale(0.7);
+  transition: all 0.25s ease;
+}
+
+.sector-option:hover .sector-card {
+  border-color: rgba(212, 175, 55, 0.55);
+  transform: translateY(-2px);
+}
+
+.sector-option input:checked + .sector-card {
+  background: rgba(212, 175, 55, 0.07);
+  border-color: var(--enquire-gold);
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.1);
+}
+
+.sector-option input:checked + .sector-card .sector-title {
+  color: var(--enquire-gold);
+}
+
+.sector-option input:checked + .sector-card .sector-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.sector-option input:focus-visible + .sector-card {
+  outline: 2px solid var(--enquire-gold);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   BUDGET SELECTION
+========================================= */
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.budget-option {
+  cursor: pointer;
+}
+
+.budget-card {
+  min-height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 10px;
+
+  background: #0b0b0b;
+  border: 1px solid var(--enquire-border);
+  border-radius: 5px;
+
+  color: #e0e0e0;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+
+  transition: all 0.25s ease;
+}
+
+.budget-option:hover .budget-card {
+  border-color: rgba(212, 175, 55, 0.6);
+}
+
+.budget-option input:checked + .budget-card {
+  background: rgba(212, 175, 55, 0.09);
+  border-color: var(--enquire-gold);
+  color: var(--enquire-gold);
+  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.12);
+}
+
+.budget-option input:focus-visible + .budget-card {
+  outline: 2px solid var(--enquire-gold);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   PROJECT DETAILS GRID
+========================================= */
+
+.enquire-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 23px 20px;
+}
+
+.enquire-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  width: 100%;
+}
+
+.enquire-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e8e8e8;
+  line-height: 1.5;
+}
+
+.enquire-field label span {
+  color: var(--enquire-gold);
+}
+
+/* =========================================
+   INPUTS & TEXTAREA
+========================================= */
+
+.enquire-field input,
+.enquire-field textarea {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+
+  background: var(--enquire-input);
+  border: 1px solid #353535;
+  border-radius: 5px;
+
+  padding: 15px 16px;
+
+  color: var(--enquire-white);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+
+  outline: none;
+  box-shadow: none;
+
+  transition: all 0.25s ease;
+}
+
+.enquire-field input {
+  height: 53px;
+}
+
+.enquire-field textarea {
+  min-height: 155px;
+  resize: vertical;
+}
+
+.enquire-field input::placeholder,
+.enquire-field textarea::placeholder {
+  color: #777777;
+  opacity: 1;
+}
+
+.enquire-field input:hover,
+.enquire-field textarea:hover {
+  border-color: #555555;
+}
+
+.enquire-field input:focus,
+.enquire-field textarea:focus {
+  background: #0e0e0e;
+  border-color: var(--enquire-gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.09);
+}
+
+.enquire-message-field {
+  margin-top: 23px;
+}
+
+/* =========================================
+   SUBMIT SECTION
+========================================= */
+
+.enquire-submit-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  padding-top: 27px;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.enquire-submit-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.enquire-submit-note span {
+  color: var(--enquire-gold);
+  font-size: 19px;
+}
+
+.enquire-submit-note p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--enquire-muted);
+  margin: 0;
+}
+
+.enquire-submit {
+  min-height: 54px;
+  padding: 15px 23px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  background: var(--enquire-gold);
+  border: 1px solid var(--enquire-gold);
+  border-radius: 5px;
+
+  color: #080808;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.enquire-submit:hover {
+  background: transparent;
+  color: var(--enquire-gold);
+}
+
+.enquire-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.enquire-submit .material-symbols-outlined {
+  font-size: 19px;
+  transition: transform 0.3s ease;
+}
+
+.enquire-submit:hover .material-symbols-outlined {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   FORM STATUS
+========================================= */
+
+.enquire-status {
+  width: 100%;
+  padding: 15px 18px;
+  border-radius: 5px;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.enquire-status.success {
+  color: var(--enquire-gold);
+  background: rgba(212, 175, 55, 0.07);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.enquire-status.error {
+  color: #ff7777;
+  background: rgba(255, 70, 70, 0.07);
+  border: 1px solid rgba(255, 70, 70, 0.25);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .enquire-form {
+    padding: 35px;
+  }
+
+  .sector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sector-card {
+    min-height: 110px;
+  }
+
+  .budget-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .enquire-hero {
+    padding: 65px 20px;
+  }
+
+  .enquire-hero h1 {
+    font-size: 36px;
+    letter-spacing: -0.6px;
+  }
+
+  .enquire-hero p {
+    font-size: 13px;
+  }
+
+  .enquire-section {
+    padding: 45px 16px 65px;
+  }
+
+  .enquire-form {
+    padding: 25px 19px;
+    gap: 30px;
+  }
+
+  .enquire-form-header h2 {
+    font-size: 25px;
+  }
+
+  .enquire-section-heading {
+    gap: 12px;
+  }
+
+  .enquire-section-heading h3 {
+    font-size: 17px;
+  }
+
+  .enquire-section-heading p {
+    font-size: 12px;
+  }
+
+  .enquire-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .enquire-message-field {
+    margin-top: 22px;
+  }
+
+  .enquire-submit-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .enquire-submit {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .enquire-hero h1 {
+    font-size: 31px;
+  }
+
+  .enquire-form {
+    padding: 22px 15px;
+  }
+
+  .sector-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .sector-card {
+    padding: 14px 12px;
+    min-height: 100px;
+  }
+
+  .sector-title {
+    font-size: 12px;
+  }
+
+  .budget-card {
+    font-size: 11px;
+    padding: 10px 5px;
+  }
+}

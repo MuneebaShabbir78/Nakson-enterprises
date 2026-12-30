@@ -1,0 +1,390 @@
+/* =========================================
+   CLIENT BENEFITS SECTION
+========================================= */
+
+.nakson-benefits-section {
+  --benefit-gold: #d4af37;
+  --benefit-bg: #10100f;
+  --benefit-card: #191916;
+  --benefit-text: #f5f1e8;
+  --benefit-muted: #aaa69c;
+  --benefit-border: rgba(212, 175, 55, 0.2);
+
+  position: relative;
+  width: 100%;
+  padding: 100px 0;
+  background: var(--benefit-bg);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Background Decoration */
+
+.nakson-benefits-section::before {
+  content: "";
+  position: absolute;
+  left: -180px;
+  bottom: -200px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.04);
+  filter: blur(110px);
+  pointer-events: none;
+}
+
+.nakson-benefits-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 65px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   LEFT INTRO CONTENT
+========================================= */
+
+.nakson-benefits-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.nakson-benefits-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 24px;
+}
+
+.nakson-benefits-eyebrow span {
+  width: 30px;
+  height: 1px;
+  background: var(--benefit-gold);
+}
+
+.nakson-benefits-eyebrow p {
+  margin: 0;
+  color: var(--benefit-gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.nakson-benefits-intro h2 {
+  margin: 0;
+  color: var(--benefit-text);
+  font-size: clamp(32px, 3.5vw, 46px);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -1px;
+}
+
+.nakson-benefits-intro h2 span {
+  color: var(--benefit-gold);
+}
+
+.nakson-benefits-description {
+  margin: 22px 0 0;
+  color: var(--benefit-muted);
+  font-size: 14px;
+  line-height: 1.95;
+  max-width: 490px;
+}
+
+.nakson-benefits-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--benefit-border);
+  width: 100%;
+}
+
+.nakson-benefits-highlight .material-symbols-outlined {
+  color: var(--benefit-gold);
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.nakson-benefits-highlight p {
+  margin: 0;
+  color: var(--benefit-text);
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* =========================================
+   BENEFIT CARDS GRID
+========================================= */
+
+.nakson-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  align-items: stretch;
+}
+
+/* Individual Card */
+
+.nakson-benefit-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 300px;
+  padding: 24px 19px 20px;
+  background: var(--benefit-card);
+  border: 1px solid var(--benefit-border);
+  border-radius: 3px;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+  box-sizing: border-box;
+}
+
+.nakson-benefit-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(212, 175, 55, 0.65);
+  background: #1e1d18;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Card Top */
+
+.nakson-benefit-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.nakson-benefit-number {
+  color: var(--benefit-gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.nakson-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  background: rgba(212, 175, 55, 0.08);
+  color: var(--benefit-gold);
+  font-size: 22px;
+  transition: all 0.35s ease;
+}
+
+.nakson-benefit-card:hover .nakson-benefit-icon {
+  background: var(--benefit-gold);
+  color: #10100f;
+}
+
+/* Card Content */
+
+.nakson-benefit-content {
+  flex: 1;
+}
+
+.nakson-benefit-content h3 {
+  margin: 0 0 14px;
+  color: var(--benefit-text);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.nakson-benefit-content p {
+  margin: 0;
+  color: var(--benefit-muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* Card Bottom */
+
+.nakson-benefit-bottom {
+  margin-top: 25px;
+}
+
+.nakson-benefit-bottom span {
+  display: block;
+  width: 30px;
+  height: 1px;
+  background: var(--benefit-gold);
+  transition: width 0.35s ease;
+}
+
+.nakson-benefit-card:hover .nakson-benefit-bottom span {
+  width: 65px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .nakson-benefits-container {
+    gap: 35px;
+    padding: 0 30px;
+  }
+
+  .nakson-benefits-grid {
+    gap: 12px;
+  }
+
+  .nakson-benefit-card {
+    padding: 22px 15px;
+  }
+
+  .nakson-benefit-content h3 {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .nakson-benefits-section {
+    padding: 85px 0;
+  }
+
+  .nakson-benefits-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .nakson-benefits-intro {
+    max-width: 650px;
+  }
+
+  .nakson-benefits-intro h2 {
+    font-size: 40px;
+  }
+
+  .nakson-benefits-description {
+    max-width: 600px;
+  }
+
+  .nakson-benefit-card {
+    min-height: 260px;
+    padding: 25px 20px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .nakson-benefits-section {
+    padding: 70px 0;
+  }
+
+  .nakson-benefits-container {
+    padding: 0 20px;
+    gap: 35px;
+  }
+
+  .nakson-benefits-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .nakson-benefits-eyebrow p {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .nakson-benefits-intro h2 {
+    font-size: 34px;
+    letter-spacing: -0.7px;
+  }
+
+  .nakson-benefits-description {
+    margin-top: 17px;
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .nakson-benefits-highlight {
+    margin-top: 24px;
+    padding-top: 17px;
+  }
+
+  .nakson-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .nakson-benefit-card {
+    min-height: auto;
+    padding: 24px 22px;
+  }
+
+  .nakson-benefit-card-top {
+    margin-bottom: 30px;
+  }
+
+  .nakson-benefit-content h3 {
+    font-size: 19px;
+  }
+
+  .nakson-benefit-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .nakson-benefit-bottom {
+    margin-top: 22px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .nakson-benefits-container {
+    padding: 0 16px;
+  }
+
+  .nakson-benefits-intro h2 {
+    font-size: 30px;
+  }
+
+  .nakson-benefit-card {
+    padding: 21px 18px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .nakson-benefit-card,
+  .nakson-benefit-icon,
+  .nakson-benefit-bottom span {
+    transition: none;
+  }
+}

@@ -1,0 +1,299 @@
+/* ==================================
+   WHY CHOOSE NAKSON
+================================== */
+
+.why-section {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #080808;
+  color: #ffffff;
+  padding: 35px 6%;
+}
+
+.why-container {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+/* ==================================
+   HEADER
+================================== */
+
+.why-header {
+  max-width: 700px;
+  margin-bottom: 65px;
+}
+
+.why-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+}
+
+.why-eyebrow-line {
+  width: 32px;
+  height: 1px;
+  background: #d4af37;
+}
+
+.why-eyebrow span:last-child {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #d4af37;
+}
+
+.why-header h2 {
+  font-size: clamp(40px, 5vw, 66px);
+  line-height: 1.13;
+  letter-spacing: -2px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  color: #ffffff;
+}
+
+.why-header h2 span {
+  color: #d4af37;
+}
+
+.why-header p {
+  max-width: 620px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #a0a0a0;
+  margin: 0;
+}
+
+/* ==================================
+   TIMELINE
+================================== */
+
+.why-timeline {
+  position: relative;
+  padding-top: 0;
+  margin-bottom: 48px;
+}
+
+.why-timeline-line {
+  position: absolute;
+  top: 23px;
+  left: 8.33%;
+  width: 83.34%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    rgba(201, 164, 92, 0.5),
+    rgba(201, 164, 92, 0.15)
+  );
+}
+
+.why-timeline-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 1px;
+  background: #d4af37;
+  transition: width 0.4s ease;
+}
+
+.why-steps {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  position: relative;
+  z-index: 2;
+}
+
+/* ==================================
+   INDIVIDUAL STEP
+================================== */
+
+.why-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  text-align: center;
+  font-family: inherit;
+}
+
+.why-step-circle {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 164, 92, 0.5);
+  background: #080808;
+  color: #d4af37;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.why-step:hover .why-step-circle {
+  border-color: #d4af37;
+  background: #211b10;
+  transform: translateY(-3px);
+}
+
+.why-step.active .why-step-circle {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #080808;
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(201, 164, 92, 0.2);
+}
+
+/* Step Title */
+
+.why-step-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.why-step.active .why-step-title {
+  color: #d4af37;
+}
+
+/* Step Description */
+
+.why-step-description {
+  max-width: 190px;
+  color: #929292;
+  font-size: 11px;
+  line-height: 1.75;
+  transition: color 0.3s ease;
+}
+
+.why-step.active .why-step-description {
+  color: #c0b8a9;
+}
+
+/* ==================================
+   BOTTOM PANEL
+================================== */
+
+@keyframes whyPanelFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Button */
+
+/* ==================================
+   TABLET RESPONSIVE
+================================== */
+
+@media (max-width: 1024px) {
+  .why-section {
+    padding: 30px 5%;
+  }
+
+  .why-steps {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 35px;
+  }
+
+  .why-timeline-line {
+    display: none;
+  }
+
+  .why-step-description {
+    max-width: 220px;
+  }
+
+  .why-step-circle {
+    margin-bottom: 12px;
+  }
+}
+
+/* ==================================
+   MOBILE RESPONSIVE
+================================== */
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 30px 20px;
+  }
+
+  .why-header {
+    margin-bottom: 45px;
+  }
+
+  .why-header h2 {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -1.5px;
+  }
+
+  .why-header p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .why-steps {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  .why-step {
+    padding: 0 7px;
+  }
+
+  .why-step-circle {
+    width: 43px;
+    height: 43px;
+    font-size: 12px;
+  }
+
+  .why-step-title {
+    font-size: 12px;
+  }
+
+  .why-step-description {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .why-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .why-step {
+    padding: 0 4px;
+  }
+
+  .why-step-title {
+    font-size: 11px;
+  }
+
+  .why-step-description {
+    font-size: 9px;
+  }
+}

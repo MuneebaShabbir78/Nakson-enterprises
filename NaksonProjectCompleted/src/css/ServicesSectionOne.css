@@ -1,0 +1,330 @@
+/* =====================================
+   NAKSON — PREMIUM DARK SERVICES
+===================================== */
+
+:root {
+  --nakson-gold: #d4af37;
+  --nakson-dark: #101010;
+  --nakson-dark-alt: #171717;
+  --nakson-heading: #f5f3ed;
+  --nakson-text: #b8b8b8;
+}
+
+/* MAIN SECTION */
+
+.nakson-services-section {
+  width: 100%;
+  background: var(--nakson-dark);
+  color: var(--nakson-heading);
+  overflow: hidden;
+}
+
+/* SERVICE ITEM */
+
+.nakson-service-item {
+  padding: 105px 24px;
+  background: var(--nakson-dark);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.nakson-service-dark {
+  background: var(--nakson-dark-alt);
+}
+
+.nakson-service-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 75px;
+  align-items: center;
+}
+
+/* IMAGE */
+
+.nakson-service-image {
+  width: 100%;
+  min-width: 0;
+}
+
+.nakson-image-right {
+  order: 2;
+}
+
+.nakson-service-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: #1c1c1c;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.nakson-service-image-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(212, 175, 55, 0.12);
+  pointer-events: none;
+}
+
+.nakson-service-image-wrapper img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.nakson-service-image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* CONTENT */
+
+.nakson-service-content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 0;
+}
+
+.nakson-content-left {
+  order: 1;
+}
+
+/* META */
+
+.nakson-service-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--nakson-gold);
+}
+
+.nakson-service-meta > span:first-child {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+}
+
+.nakson-service-icon {
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--nakson-gold);
+}
+
+/* HEADING */
+
+.nakson-service-content h2 {
+  margin: 0;
+  font-size: 45px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -1px;
+  color: var(--nakson-heading);
+  overflow-wrap: break-word;
+}
+
+/* DESCRIPTION */
+
+.nakson-service-description {
+  margin: 0;
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--nakson-text);
+  font-weight: 400;
+}
+
+/* FEATURES */
+
+.nakson-service-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 20px;
+}
+
+.nakson-service-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #dedbd2;
+}
+
+.nakson-service-features li .material-symbols-outlined {
+  color: var(--nakson-gold);
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+/* BUTTON */
+
+.nakson-service-button-wrapper {
+  margin-top: 8px;
+}
+
+.nakson-service-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 17px 27px;
+  background: transparent;
+  color: var(--nakson-gold);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  border: 1px solid var(--nakson-gold);
+  transition: all 0.35s ease;
+}
+
+.nakson-service-button .material-symbols-outlined {
+  font-size: 20px;
+  color: var(--nakson-gold);
+  transition: transform 0.35s ease;
+}
+
+.nakson-service-button:hover {
+  background: var(--nakson-gold);
+  color: #101010;
+}
+
+.nakson-service-button:hover .material-symbols-outlined {
+  color: #101010;
+  transform: translateX(5px);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1024px) {
+  .nakson-service-item {
+    padding: 80px 30px;
+  }
+
+  .nakson-service-container {
+    gap: 42px;
+  }
+
+  .nakson-service-content h2 {
+    font-size: 37px;
+  }
+
+  .nakson-service-description {
+    font-size: 15px;
+  }
+
+  .nakson-service-features {
+    gap: 18px 14px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+  .nakson-service-item {
+    padding: 65px 24px;
+  }
+
+  .nakson-service-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .nakson-image-right,
+  .nakson-content-left {
+    order: 0;
+  }
+
+  .nakson-service-content {
+    gap: 22px;
+  }
+
+  .nakson-service-content h2 {
+    font-size: 35px;
+  }
+
+  .nakson-service-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+  .nakson-service-item {
+    padding: 48px 18px;
+  }
+
+  .nakson-service-container {
+    gap: 28px;
+  }
+
+  .nakson-service-content h2 {
+    font-size: 29px;
+    letter-spacing: -0.5px;
+  }
+
+  .nakson-service-meta {
+    padding-bottom: 14px;
+  }
+
+  .nakson-service-meta > span:first-child {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+  }
+
+  .nakson-service-icon {
+    font-size: 27px;
+  }
+
+  .nakson-service-description {
+    font-size: 14px;
+  }
+
+  .nakson-service-features {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .nakson-service-features li {
+    font-size: 14px;
+  }
+
+  .nakson-service-button {
+    padding: 15px 20px;
+    font-size: 11px;
+  }
+}
+
+/* EXTRA SMALL DEVICES */
+
+@media (max-width: 320px) {
+  .nakson-service-item {
+    padding: 40px 15px;
+  }
+
+  .nakson-service-content h2 {
+    font-size: 26px;
+  }
+
+  .nakson-service-button {
+    gap: 10px;
+    padding: 14px 16px;
+  }
+}

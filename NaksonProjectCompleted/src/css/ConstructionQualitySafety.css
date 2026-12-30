@@ -1,0 +1,283 @@
+/* Main Section */
+
+.quality-safety-section {
+  width: 100%;
+  background: #171815;
+  padding: 100px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.quality-safety-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 75px;
+}
+
+/* Image */
+
+.quality-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 560px;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(197, 164, 109, 0.25);
+}
+
+.quality-safety-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s ease;
+}
+
+.quality-image-wrapper:hover .quality-safety-image {
+  transform: scale(1.05);
+}
+
+.quality-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 11, 9, 0.9),
+    rgba(10, 11, 9, 0.05) 65%
+  );
+}
+
+.quality-image-caption {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+  z-index: 2;
+}
+
+.quality-image-caption span {
+  display: block;
+  color: #d4af37;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.quality-image-caption h3 {
+  color: #fff;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+/* Content */
+
+.quality-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.quality-label {
+  color: #d4af37;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.quality-content h2 {
+  color: #fff;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+}
+
+.quality-description {
+  color: #a3a39d;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+/* Quality Points */
+
+.quality-points {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quality-point {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 17px 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(197, 164, 109, 0.12);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.quality-point:hover {
+  background: rgba(197, 164, 109, 0.07);
+  border-color: rgba(197, 164, 109, 0.5);
+  transform: translateX(6px);
+}
+
+.quality-point-icon {
+  min-width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(197, 164, 109, 0.1);
+  border-radius: 5px;
+}
+
+.quality-point-icon span {
+  color: #d4af37;
+  font-size: 25px;
+}
+
+.quality-point p {
+  color: #e4e4df;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Bottom Detail */
+
+.quality-bottom-line {
+  width: 65px;
+  height: 2px;
+  background: #d4af37;
+  margin-top: 35px;
+  margin-bottom: 17px;
+}
+
+.quality-footer-text {
+  color: #d4af37;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .quality-safety-section {
+    padding: 80px 24px;
+  }
+
+  .quality-safety-container {
+    gap: 40px;
+  }
+
+  .quality-image-wrapper {
+    height: 480px;
+  }
+
+  .quality-content h2 {
+    font-size: 37px;
+  }
+
+  .quality-point {
+    padding: 14px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .quality-safety-section {
+    padding: 65px 20px;
+  }
+
+  .quality-safety-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .quality-image-wrapper {
+    height: 420px;
+  }
+
+  .quality-content h2 {
+    font-size: 38px;
+  }
+
+  .quality-description {
+    font-size: 14px;
+  }
+
+  .quality-point p {
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .quality-safety-section {
+    padding: 55px 16px;
+  }
+
+  .quality-image-wrapper {
+    height: 330px;
+  }
+
+  .quality-image-caption {
+    left: 22px;
+    bottom: 24px;
+  }
+
+  .quality-image-caption h3 {
+    font-size: 27px;
+  }
+
+  .quality-content h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .quality-label {
+    font-size: 11px;
+  }
+
+  .quality-point {
+    gap: 12px;
+    padding: 13px 11px;
+  }
+
+  .quality-point-icon {
+    min-width: 38px;
+    height: 38px;
+  }
+
+  .quality-point-icon span {
+    font-size: 22px;
+  }
+
+  .quality-footer-text {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .quality-safety-image,
+  .quality-point {
+    transition: none;
+  }
+}

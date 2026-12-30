@@ -1,0 +1,276 @@
+/* =================================
+   WHY TECHNOLOGY MATTERS
+================================= */
+
+.why-tech-section {
+  position: relative;
+  width: 100%;
+  padding: 120px 0;
+  background: #080808;
+  overflow: hidden;
+  border-top: 1px solid #d4af37;
+}
+
+/* Background Image */
+
+.why-tech-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.45;
+  filter: saturate(0.65);
+}
+
+/* Dark Overlay */
+
+.why-tech-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 8, 8, 0.88) 0%,
+    rgba(8, 8, 8, 0.72) 45%,
+    rgba(8, 8, 8, 0.94) 100%
+  );
+}
+
+.why-tech-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1360px;
+  padding: 0 55px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.why-tech-heading {
+  max-width: 900px;
+  margin-bottom: 75px;
+  animation: whyTechFadeUp 0.8s ease both;
+}
+
+.why-tech-eyebrow {
+  display: block;
+  margin-bottom: 25px;
+  color: #d4af37;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.why-tech-heading h2 {
+  margin: 0;
+  color: #f5f2eb;
+  font-size: clamp(38px, 5.2vw, 68px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.why-tech-heading h2 span {
+  color: #d4af37;
+}
+
+/* Benefits Grid */
+
+.why-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 90px;
+  row-gap: 60px;
+  padding-top: 55px;
+  border-top: 1px solid #d4af37;
+}
+
+/* Individual Item */
+
+.why-tech-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  animation: whyTechFadeUp 0.8s ease both;
+}
+
+.why-tech-item:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.why-tech-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.why-tech-item:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+/* Gold Dot */
+
+.why-tech-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  margin-top: 9px;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 15px #d4af37;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.why-tech-item:hover .why-tech-dot {
+  transform: scale(1.5);
+  box-shadow: 0 0 25px #d4af37;
+}
+
+/* Content */
+
+.why-tech-content {
+  position: relative;
+}
+
+.why-tech-number {
+  display: block;
+  margin-bottom: 12px;
+  color: #d4af37;
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.why-tech-content h3 {
+  margin: 0 0 13px;
+  color: #f5f2eb;
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 500;
+  line-height: 1.4;
+  transition: color 0.35s ease;
+}
+
+.why-tech-item:hover h3 {
+  color: #d4af37;
+}
+
+.why-tech-content p {
+  max-width: 470px;
+  margin: 0;
+  color: #aaa69d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Animation */
+
+@keyframes whyTechFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 992px) {
+  .why-tech-section {
+    padding: 100px 0;
+  }
+
+  .why-tech-container {
+    padding: 0 35px;
+  }
+
+  .why-tech-grid {
+    column-gap: 45px;
+    row-gap: 45px;
+  }
+
+  .why-tech-heading h2 {
+    font-size: 52px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+  .why-tech-section {
+    padding: 75px 0;
+  }
+
+  .why-tech-container {
+    padding: 0 22px;
+  }
+
+  .why-tech-background {
+    object-position: 60% center;
+  }
+
+  .why-tech-heading {
+    margin-bottom: 45px;
+  }
+
+  .why-tech-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+
+  .why-tech-heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+  }
+
+  .why-tech-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 35px;
+  }
+
+  .why-tech-item {
+    gap: 18px;
+  }
+
+  .why-tech-dot {
+    width: 8px;
+    height: 8px;
+    margin-top: 8px;
+  }
+
+  .why-tech-content h3 {
+    font-size: 19px;
+  }
+
+  .why-tech-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .why-tech-item,
+  .why-tech-heading {
+    animation: none;
+  }
+
+  .why-tech-item,
+  .why-tech-dot {
+    transition: none;
+  }
+}

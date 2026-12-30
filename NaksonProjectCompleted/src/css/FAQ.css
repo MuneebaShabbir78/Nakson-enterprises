@@ -1,0 +1,618 @@
+/* =========================================
+   NAKSON ENTERPRISES - PREMIUM FAQ
+========================================= */
+
+/* BOX SIZING */
+.nak-faq-section,
+.nak-faq-section *,
+.nak-faq-section *::before,
+.nak-faq-section *::after {
+  box-sizing: border-box;
+}
+
+/* MAIN SECTION */
+.nak-faq-section {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 30px 24px;
+  background: #000000;
+  color: #ffffff;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: inherit;
+}
+
+/* BACKGROUND GLOW */
+.nak-faq-section::before {
+  content: "";
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  top: -300px;
+  left: -200px;
+  background: radial-gradient(
+    circle,
+    rgba(212, 175, 55, 0.09),
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+.nak-faq-section::after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  bottom: -250px;
+  right: -200px;
+  background: radial-gradient(
+    circle,
+    rgba(212, 175, 55, 0.07),
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* MAIN CONTAINER */
+.nak-faq-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.nak-faq-intro {
+  max-width: 760px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+.nak-faq-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.nak-faq-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+}
+
+.nak-faq-intro h2 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin: 0 0 22px;
+}
+
+.nak-faq-intro h2 span {
+  color: #d4af37;
+}
+
+.nak-faq-intro > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #a3a3a3;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   FAQ LIST
+========================================= */
+
+.nak-faq-list {
+  width: 100%;
+  max-width: 100%;
+  border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.nak-faq-item {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  transition: background 0.35s ease;
+  min-width: 0;
+}
+
+.nak-faq-item.active {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 175, 55, 0.07),
+    rgba(212, 175, 55, 0.015)
+  );
+  border-bottom-color: #d4af37;
+}
+
+/* =========================================
+   FAQ HEADER
+========================================= */
+
+.nak-faq-header {
+  width: 100%;
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 15px;
+  min-width: 0;
+}
+
+.nak-faq-number {
+  flex-shrink: 0;
+  width: 42px;
+  color: #d4af37;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nak-faq-question {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: start;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.nak-faq-title {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+  min-width: 0;
+}
+
+.nak-faq-item.active .nak-faq-title,
+.nak-faq-question:hover .nak-faq-title {
+  color: #d4af37;
+}
+
+.nak-faq-tag {
+  padding: 5px 11px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  border-radius: 30px;
+  color: #d4af37;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.nak-faq-subtitle {
+  grid-column: 1 / -1;
+  color: #858585;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   TOGGLE BUTTON
+========================================= */
+
+.nak-faq-toggle {
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d4af37;
+  border-radius: 50%;
+  background: transparent;
+  color: #d4af37;
+  font-size: 27px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.nak-faq-toggle:hover,
+.nak-faq-item.active .nak-faq-toggle {
+  background: #d4af37;
+  color: #000000;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.nak-faq-toggle span {
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   EXPANDABLE CONTENT
+========================================= */
+
+.nak-faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.45s ease,
+    opacity 0.35s ease;
+}
+
+.nak-faq-item.active .nak-faq-content {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.nak-faq-content-inner {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 55px;
+  padding: 0 25px;
+}
+
+.nak-faq-item.active .nak-faq-content-inner {
+  padding: 15px 25px 40px;
+}
+
+/* =========================================
+   CONTENT TEXT
+========================================= */
+
+.nak-faq-text {
+  min-width: 0;
+  padding-top: 10px;
+}
+
+.nak-faq-text > p {
+  color: #b0b0b0;
+  font-size: 14px;
+  line-height: 2;
+  margin: 0 0 28px;
+  overflow-wrap: break-word;
+}
+
+/* =========================================
+   TAGS
+========================================= */
+
+.nak-faq-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.nak-faq-tags span {
+  padding: 9px 14px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 30px;
+  background: rgba(212, 175, 55, 0.06);
+  color: #d4af37;
+  font-size: 11px;
+  transition: all 0.3s ease;
+}
+
+.nak-faq-tags span:hover {
+  background: #d4af37;
+  color: #000000;
+}
+
+/* =========================================
+   LINK
+========================================= */
+
+.nak-faq-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.nak-faq-link:hover {
+  gap: 17px;
+  color: #ffffff;
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.nak-faq-image {
+  width: 100%;
+  max-width: 100%;
+  height: 260px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 14px;
+  position: relative;
+  min-width: 0;
+}
+
+.nak-faq-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.3));
+  pointer-events: none;
+}
+
+.nak-faq-image img {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.nak-faq-image:hover img {
+  transform: scale(1.06);
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.nak-faq-bottom {
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.nak-faq-bottom p {
+  margin: 0;
+  color: #999999;
+  font-size: 14px;
+}
+
+.nak-faq-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nak-faq-bottom a:hover {
+  color: #ffffff;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .nak-faq-section {
+    padding: 25px 30px;
+  }
+
+  .nak-faq-intro {
+    margin-bottom: 55px;
+  }
+
+  .nak-faq-header {
+    gap: 15px;
+  }
+
+  .nak-faq-title {
+    font-size: 17px;
+  }
+
+  .nak-faq-subtitle {
+    display: none;
+  }
+
+  .nak-faq-content-inner {
+    gap: 25px;
+  }
+
+  .nak-faq-image {
+    height: 220px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .nak-faq-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 30px 17px;
+  }
+
+  .nak-faq-intro {
+    margin-bottom: 40px;
+  }
+
+  .nak-faq-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+    gap: 8px;
+  }
+
+  .nak-faq-intro h2 {
+    font-size: clamp(30px, 8vw, 39px);
+    letter-spacing: -0.8px;
+  }
+
+  .nak-faq-intro > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .nak-faq-header {
+    min-height: 82px;
+    gap: 9px;
+    padding: 16px 3px;
+  }
+
+  .nak-faq-number {
+    width: 25px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .nak-faq-question {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .nak-faq-title {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .nak-faq-tag {
+    font-size: 8px;
+    padding: 3px 8px;
+  }
+
+  .nak-faq-toggle {
+    width: 32px;
+    height: 32px;
+    font-size: 21px;
+  }
+
+  /* MOBILE CONTENT */
+
+  .nak-faq-content-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding: 0 8px;
+  }
+
+  .nak-faq-item.active .nak-faq-content-inner {
+    padding: 8px 8px 25px;
+  }
+
+  .nak-faq-text {
+    padding-top: 5px;
+    width: 100%;
+  }
+
+  .nak-faq-text > p {
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+  }
+
+  .nak-faq-tags {
+    gap: 7px;
+    margin-bottom: 22px;
+  }
+
+  .nak-faq-tags span {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+
+  .nak-faq-image {
+    width: 100%;
+    height: 195px;
+  }
+
+  .nak-faq-bottom {
+    margin-top: 35px;
+    gap: 12px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .nak-faq-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .nak-faq-header {
+    gap: 6px;
+  }
+
+  .nak-faq-title {
+    font-size: 13px;
+  }
+
+  .nak-faq-number {
+    width: 21px;
+  }
+
+  .nak-faq-toggle {
+    width: 29px;
+    height: 29px;
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.nak-faq-question:focus-visible,
+.nak-faq-toggle:focus-visible,
+.nak-faq-link:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 5px;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nak-faq-section *,
+  .nak-faq-section *::before,
+  .nak-faq-section *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
